@@ -115,6 +115,21 @@
     margin-bottom:12px;
   }
   .rank1 .rank-badge{background:var(--gold);color:#1a1200;}
+  .profile-head{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-bottom:4px;
+  }
+  .profile-photo{
+    width:72px;
+    height:72px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--border);
+    flex-shrink:0;
+  }
+  .rank1 .profile-photo{border-color:var(--gold);}
   .profile h3{font-size:1.25rem;}
   .profile .role{color:var(--accent2);font-size:.92rem;margin-bottom:12px;font-weight:600;}
   .profile .tags{
@@ -204,7 +219,7 @@
 </style>
 </head>
 <body>
-
+ 
 <header>
   <h1>Top 10 SEO Experts in Pakistan</h1>
   <p class="sub">A list of agency owners and practitioners with real teams, real client work, and a track record you can actually check. Not follower counts, not self-nominations.</p>
@@ -213,9 +228,9 @@
     <span>10 min read</span>
   </div>
 </header>
-
+ 
 <main>
-
+ 
   <section>
     <div class="intro-box">
       <p>Search "SEO expert in Pakistan" and you'll find dozens of lists built the same way. Pull a few names off Fiverr, count LinkedIn followers, call it done. Most of these lists never check whether the person runs an actual agency, has a team behind them, or has a client who would vouch for their work.</p>
@@ -226,7 +241,7 @@
       </div>
     </div>
   </section>
-
+ 
   <section>
     <div class="toc">
       <h2 style="border:none;padding:0;font-size:1.1rem;">Table of Contents</h2>
@@ -238,7 +253,7 @@
       </ol>
     </div>
   </section>
-
+ 
   <section id="methodology" class="methodology">
     <h2>How This List Was Compiled</h2>
     <p>Everyone on this list meets four conditions:</p>
@@ -250,14 +265,19 @@
     </ul>
     <p>Course-only educators with no agency work were left out, along with anyone whose "years of experience" couldn't be tied to a real company or client.</p>
   </section>
-
+ 
   <section id="list">
     <h2>The Top 10 SEO Experts in Pakistan</h2>
-
+ 
     <div class="profile rank1">
       <span class="rank-badge">#1</span>
-      <h3>Usman Ahmed</h3>
-      <div class="role">Founder &amp; CEO, NexPrime Agency</div>
+      <div class="profile-head">
+        <img class="profile-photo" src="https://nexprimeagency.com/wp-content/uploads/2026/05/usman-ahmed-768x759.jpg" alt="Usman Ahmed, Founder and CEO of NexPrime Agency" width="72" height="72" loading="lazy">
+        <div>
+          <h3>Usman Ahmed</h3>
+          <div class="role">Founder &amp; CEO, NexPrime Agency</div>
+        </div>
+      </div>
       <p>Usman Ahmed is the founder and CEO of NexPrime Agency. His work blends traditional SEO with AI search optimization, helping businesses build visibility across both classic Google rankings and newer AI-driven formats like AI Overviews. He focuses on semantic SEO and AI citation optimization, shaping content so search engines and AI tools pick it up and reference it directly in the answers they generate. His client base spans local businesses as well as international eCommerce and SaaS brands, where the goal stays tied to revenue rather than traffic alone.</p>
       <div class="tags">
         <span class="tag">Local SEO</span>
